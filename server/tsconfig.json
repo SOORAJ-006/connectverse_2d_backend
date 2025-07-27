@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",             // Use Node.js-style module resolution
+    "moduleResolution": "NodeNext",   // Required for 'NodeNext'
+    "target": "ES2022",               // Optional: better async/await and top-level await support
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true
+  }
+}

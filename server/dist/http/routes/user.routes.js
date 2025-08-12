@@ -1,8 +1,8 @@
 "use strict";
+// import { Router } from "express";
+// import { login, registration } from '../controller/user.controller';
 Object.defineProperty(exports, "__esModule", { value: true });
-const express_1 = require("express");
-const user_controller_1 = require("../controller/user.controller");
-const router = (0, express_1.Router)();
-router.route('/register').post(user_controller_1.registration);
-router.route('/login').post(user_controller_1.login);
-exports.default = router;
+// const router = Router();
+// router.route('/register').post(registration);
+// router.route('/login').post(login)
+// export default router;
